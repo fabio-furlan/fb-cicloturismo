@@ -1,8 +1,8 @@
 # Estudo: Keycloak
 
 Ambiente local do Keycloak, que vai cuidar do login do ADM e dos clientes do site. A integração está sendo feita por
-partes (veja [o andamento](#integração)): a API já aceita os tokens do Keycloak, mas o frontend ainda usa o login
-próprio da API.
+partes (veja [o andamento](#integração)): a API já aceita os tokens do Keycloak e o painel do ADM já pode entrar por ele,
+quando configurado. Sem a configuração, o painel usa o login próprio da API. O login dos clientes ainda não foi feito.
 
 ## Subir e derrubar
 
